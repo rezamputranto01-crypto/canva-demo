@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mini Canva</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sidebar">
+    <h2>Tools</h2>
+    <button onclick="addText()">Add Text</button>
+    <button onclick="addShape()">Add Shape</button>
+    <label>Background: <input type="color" onchange="changeBackground(this.value)"></label>
+  </div>
+
+  <div id="canvas" class="canvas"></div>
+
+  <div class="properties">
+    <h2>Properties</h2>
+    <label>Font Size:
+      <input type="number" id="fontSize" min="10" max="100" value="20" onchange="updateFontSize()">
+    </label>
+    <label>Text Color:
+      <input type="color" id="fontColor" value="#000000" onchange="updateFontColor()">
+    </label>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

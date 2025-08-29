@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar, .properties {
+  width: 200px;
+  padding: 15px;
+  background: #f3f3f3;
+  border-right: 1px solid #ddd;
+}
+
+.properties {
+  border-left: 1px solid #ddd;
+}
+
+.canvas {
+  flex: 1;
+  position: relative;
+  background: white;
+  overflow: hidden;
+}
+
+.draggable {
+  position: absolute;
+  cursor: move;
+  user-select: none;
+}
+
+.shape {
+  width: 100px;
+  height: 100px;
+  background: lightblue;
+}
